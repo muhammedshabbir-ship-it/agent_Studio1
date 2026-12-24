@@ -1,0 +1,20 @@
+{
+  "name": "agent-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent Studio: 57-agent multi-system platform (HTML/CSS/JS) as web app and Android APK",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "serve": "npx serve .",
+    "android:sync": "npm run build && npx cap sync android",
+    "spec": "node scripts/gen-spec.js",
+    "vault": "node server/vault-service.js",
+    "vault:mcp": "node server/vault-mcp.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  },
+  "license": "MIT"
+}

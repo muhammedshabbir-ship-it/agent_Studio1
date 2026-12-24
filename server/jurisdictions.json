@@ -1,0 +1,13 @@
+{
+  "asOf": "2026-10-30",
+  "note": "Starting point only. Lists change. Confirm against FATF, DFAT (Australian Sanctions Office) and your bank before relying on it, and edit this file when they change. This software cannot grant an exemption or licence.",
+  "sources": [
+    "FATF: Jurisdictions under Increased Monitoring, 30 October 2026 (18 jurisdictions; Bulgaria, Cote d'Ivoire, DR Congo and Monaco removed in October 2026)",
+    "Your Standard Operating Plan: prohibited without a written exemption or DFAT licence: DPRK, Iran, Myanmar (high-risk / call for action) and Syria, Yemen"
+  ],
+  "prohibited": { "KP": "North Korea (DPRK)", "IR": "Iran", "MM": "Myanmar", "SY": "Syria", "YE": "Yemen" },
+  "grey": {
+    "AO": "Angola", "BO": "Bolivia", "BA": "Bosnia and Herzegovina", "CM": "Cameroon", "HT": "Haiti", "IQ": "Iraq", "KE": "Kenya", "KW": "Kuwait",
+    "LA": "Lao PDR", "LB": "Lebanon", "NP": "Nepal", "PG": "Papua New Guinea", "SS": "South Sudan", "SY": "Syria", "VE": "Venezuela", "VN": "Vietnam", "VG": "Virgin Islands (UK)", "YE": "Yemen"
+  }
+}
